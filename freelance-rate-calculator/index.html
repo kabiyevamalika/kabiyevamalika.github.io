@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freelance Rate Calculator: What Should I Charge Per Hour?</title>
+<link rel="canonical" href="https://kabiyevamalika.github.io/freelance-rate-calculator/">
+<meta name="description" content="Free freelance rate calculator. Work out the hourly rate, day rate and retainer you need to keep your target income after taxes, business costs, holidays and unbilled time.">
+<meta name="keywords" content="freelance rate calculator, hourly rate calculator, how much should I charge freelance, day rate calculator, freelancer pricing, consultant rate">
+<meta property="og:title" content="Freelance Rate Calculator">
+<meta property="og:description" content="Free freelance rate calculator. Work out the hourly rate, day rate and retainer you need to keep your target income after taxes, business costs, holidays and unbilled time.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Freelance Rate Calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free freelance rate calculator. Work out the hourly rate, day rate and retainer you need to keep your target income after taxes, business costs, holidays and unbilled time."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate my freelance hourly rate?","acceptedAnswer":{"@type":"Answer","text":"Add the income you want to keep, your taxes and your yearly business costs, then divide by the hours you can actually bill in a year, after holidays, sick days and admin time."}},{"@type":"Question","name":"How many hours a year can a freelancer bill?","acceptedAnswer":{"@type":"Answer","text":"Usually 1,000 to 1,400. Out of about 1,800 working hours, freelancers spend 30 to 50 percent on admin, sales, email and learning, which nobody pays for."}},{"@type":"Question","name":"Should I charge by the hour or by the project?","acceptedAnswer":{"@type":"Answer","text":"Use your hourly rate to price the work, then quote clients a project price. Project prices reward you for working fast, and clients prefer knowing the total upfront."}},{"@type":"Question","name":"What should my day rate be?","acceptedAnswer":{"@type":"Answer","text":"Your hourly rate times the hours you can bill in a day. Many freelancers bill 5 to 6 hours in an 8-hour day."}}]}
+</script>
+<style>
+:root{--navy:#1F2A44;--rust:#C4703F;--bg:#F6F1EA;--card:#fff;--muted:#5d6475;--line:#e3ddd3;--ok:#2e7d4f;--warn:#b7791f;--bad:#b3261e}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--navy);line-height:1.5}
+main{max-width:920px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:clamp(26px,4vw,38px);margin:0 0 6px;letter-spacing:-.5px}
+.lead{color:var(--muted);margin:0 0 24px;font-size:17px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+label:first-child{margin-top:0}
+.hint{font-weight:400;color:var(--muted);font-size:12px}
+input,select{width:100%;padding:11px 12px;font-size:16px;border:1px solid #cfc8bc;border-radius:9px;background:#fffdf9;color:var(--navy)}
+input:focus,select:focus{outline:2px solid var(--rust);border-color:transparent}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.big{font-size:48px;font-weight:800;line-height:1.1;margin:6px 0 2px}
+.sub{color:var(--muted);font-size:14px}
+.pill{display:inline-block;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:700;margin-top:10px}
+.ok{background:#e3f1e8;color:var(--ok)}.warn{background:#fbf0dc;color:var(--warn)}.bad{background:#f8e1df;color:var(--bad)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.stat{background:#faf7f2;border-radius:10px;padding:10px 12px}
+.stat b{display:block;font-size:18px}
+canvas{width:100%;height:220px;margin-top:16px}
+.cta{margin-top:22px;background:var(--navy);color:#fff;border-radius:14px;padding:22px;display:none}
+.cta h2{margin:0 0 6px;font-size:20px}
+.cta p{margin:0 0 14px;color:#cfd5e3}
+.cta a{display:inline-block;background:var(--rust);color:#fff;text-decoration:none;padding:11px 18px;border-radius:9px;font-weight:700}
+section.faq{margin-top:34px}
+section.faq h2{font-size:22px}
+section.faq h3{font-size:16px;margin:18px 0 4px}
+section.faq p{margin:0;color:#3d4457}
+footer{margin-top:40px;color:var(--muted);font-size:12px}
+
+.tools{margin-top:34px}.tools h2{font-size:22px}
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tl a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;color:var(--navy);text-decoration:none}
+.tl a b{display:block;font-size:17px;margin-bottom:4px}.tl a span{color:var(--muted);font-size:14px}
+.tl a:hover{border-color:var(--rust)}
+nav.top{font-size:14px;margin-bottom:18px}nav.top a{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="https://kabiyevamalika.github.io/">Free business calculators</a> / Freelance Rate Calculator</nav>
+<h1>Freelance Rate Calculator</h1>
+<p class="lead">What should you charge per hour? Enter the income you want to keep, your taxes, costs and time off, and see the minimum hourly rate, day rate and retainer that get you there. Free, private, nothing leaves your browser.</p>
+<div class="grid">
+  <div class="card">
+    <label for="inc">Income you want to keep per year <span class="hint">after tax</span></label><input id="inc" type="number" inputmode="decimal" value="60000" min="0">
+    <div class="row2"><div><label for="tax">Tax rate <span class="hint">%</span></label><input id="tax" type="number" inputmode="decimal" value="25" min="0" max="90"></div>
+    <div><label for="costs">Business costs per year</label><input id="costs" type="number" inputmode="decimal" value="9000" min="0"></div></div>
+    <div class="row2"><div><label for="weeks">Weeks off per year <span class="hint">holiday</span></label><input id="weeks" type="number" inputmode="decimal" value="4" min="0" max="52"></div>
+    <div><label for="days">Other days off <span class="hint">public, sick</span></label><input id="days" type="number" inputmode="decimal" value="15" min="0"></div></div>
+    <div class="row2"><div><label for="hours">Hours worked per day</label><input id="hours" type="number" inputmode="decimal" value="8" min="1" max="16"></div>
+    <div><label for="bill">Billable share <span class="hint">%</span></label><input id="bill" type="number" inputmode="decimal" value="65" min="1" max="100"></div></div>
+    <div class="row2"><div><label for="buf">Buffer for slow months <span class="hint">%</span></label><input id="buf" type="number" inputmode="decimal" value="10" min="0"></div>
+    <div><label for="cur">Currency</label><select id="cur"><option value="USD">USD $</option><option value="EUR">EUR €</option><option value="GBP">GBP £</option><option value="CAD">CAD $</option><option value="AUD">AUD $</option><option value="INR">INR ₹</option><option value="KZT">KZT ₸</option><option value="AED">AED</option></select></div></div>
+  </div>
+  <div class="card" aria-live="polite">
+    <div class="sub">Your minimum hourly rate</div>
+    <div class="big" id="rate">-</div>
+    <div class="sub" id="why">-</div>
+    <span class="pill ok" id="badge"></span>
+    <div class="stats">
+      <div class="stat"><span class="sub">Full day rate <span class="hint">(whole day billed)</span></span><b id="day">-</b></div>
+      <div class="stat"><span class="sub">20-hour monthly retainer</span><b id="ret">-</b></div>
+      <div class="stat"><span class="sub">Revenue needed per year</span><b id="rev">-</b></div>
+      <div class="stat"><span class="sub">Billable hours per year</span><b id="bh">-</b></div>
+      <div class="stat"><span class="sub">Revenue needed per month</span><b id="pm">-</b></div>
+      <div class="stat"><span class="sub">Billable hours per week</span><b id="hw">-</b></div>
+    </div>
+  </div>
+</div>
+<div class="cta" id="cta"><h2>Quote your next project in 2 minutes</h2><p>The Freelance Rate Calculator spreadsheet adds an itemised expense list, a table of rates at different billable levels and a project quote builder with a safety buffer. Works in Excel and Google Sheets.</p><a id="ctaLink" href="#" rel="noopener">Get the freelance rate template</a></div>
+<section class="faq"><h2>Questions and answers</h2><h3>How do I calculate my freelance hourly rate?</h3><p>Add the income you want to keep, your taxes and your yearly business costs, then divide by the hours you can actually bill in a year, after holidays, sick days and admin time.</p><h3>How many hours a year can a freelancer bill?</h3><p>Usually 1,000 to 1,400. Out of about 1,800 working hours, freelancers spend 30 to 50 percent on admin, sales, email and learning, which nobody pays for.</p><h3>Should I charge by the hour or by the project?</h3><p>Use your hourly rate to price the work, then quote clients a project price. Project prices reward you for working fast, and clients prefer knowing the total upfront.</p><h3>What should my day rate be?</h3><p>Your hourly rate times the hours you can bill in a day. Many freelancers bill 5 to 6 hours in an 8-hour day.</p></section>
+<section class="tools"><h2>More free business calculators</h2><div class="tl"><a href="https://kabiyevamalika.github.io/cash-runway-calculator/"><b>Cash Runway Calculator</b><span>How many months until your business runs out of cash.</span></a><a href="https://kabiyevamalika.github.io/break-even-calculator/"><b>Break-Even Calculator</b><span>How many units you must sell to cover your costs.</span></a></div></section>
+<footer>This calculator is for planning only and is not financial advice. All numbers stay in your browser.</footer>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+function num(id){ const v = parseFloat($(id).value); return isFinite(v) ? Math.min(Math.max(v,0),1e12) : 0; }
+function fmt(n,d){ const cur=$("cur").value; try{return new Intl.NumberFormat(undefined,{style:"currency",currency:cur,maximumFractionDigits:d||0}).format(n);}catch(e){return (Math.round(n*100)/100).toLocaleString()+" "+cur;} }
+function units(n){ return Math.round(n).toLocaleString(); }
+const PRODUCT_URL = "https://kabiyeva.gumroad.com/l/freelance-rate-calculator";
+function calc(){
+  const inc=num("inc"), tax=Math.min(num("tax"),95)/100, costs=num("costs"), wk=num("weeks"), dd=num("days"), h=Math.min(num("hours"),16), bill=Math.min(num("bill"),100)/100, buf=num("buf")/100;
+  const rev=(inc/(1-tax)+costs)*(1+buf); const wdays=Math.max(0,5*(52-wk)-dd); const bh=wdays*h*bill;
+  if(bh<=0){ $("rate").textContent="-"; $("why").textContent="Add some working time to see a rate."; $("badge").textContent=""; $("badge").className=""; ["day","ret","rev","bh","pm","hw"].forEach(id=>$(id).textContent="-"); return; }
+  const r=rev/bh;
+  $("rate").textContent=fmt(r)+" / hour"; $("why").textContent="To keep "+fmt(inc)+" a year after "+Math.round(tax*100)+"% tax and "+fmt(costs)+" of costs.";
+  $("badge").textContent="Charge at least this"; $("badge").className="pill ok"; $("day").textContent=fmt(r*h); $("ret").textContent=fmt(r*20);
+  $("rev").textContent=fmt(rev); $("bh").textContent=units(bh); $("pm").textContent=fmt(rev/12); $("hw").textContent=(bh/(wdays/5)).toFixed(1);
+}
+["inc","tax","costs","weeks","days","hours","bill","buf","cur"].forEach(id=>$(id).addEventListener("input",calc));
+if(PRODUCT_URL&&PRODUCT_URL!=="#"){ $("ctaLink").href=PRODUCT_URL; $("cta").style.display="block"; }
+calc();
+</script>
+</body>
+</html>
