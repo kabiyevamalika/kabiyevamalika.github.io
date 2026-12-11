@@ -56,7 +56,7 @@ footer{margin-top:40px;color:var(--muted);font-size:12px}
 .tl a b{display:block;font-size:17px;margin-bottom:4px}.tl a span{color:var(--muted);font-size:14px}
 .tl a:hover{border-color:var(--rust)}
 nav.top{font-size:14px;margin-bottom:18px}nav.top a{color:var(--muted)}
-</style>
+body.embed .faq,body.embed .tools,body.embed footer{display:none}.embedbox textarea{width:100%;box-sizing:border-box;font:13px ui-monospace,monospace;padding:8px;border:1px solid #ccc;border-radius:6px}</style>
 </head>
 <body>
 <main>
@@ -90,8 +90,11 @@ nav.top{font-size:14px;margin-bottom:18px}nav.top a{color:var(--muted)}
 <div class="cta" id="cta"><h2>Get the full break-even spreadsheet</h2><p>A sales scenario table with a revenue vs cost chart, a price sensitivity table, a fixed-cost breakdown and a plain-English verdict. Works in Excel and Google Sheets.</p><a id="ctaLink" href="#" rel="noopener">Get the break-even template</a></div>
 <section class="faq"><h2>Questions and answers</h2><h3>What is a break-even point?</h3><p>It is the number of sales where your total revenue exactly covers your total costs, so profit is zero. Every sale above it adds profit.</p><h3>How do you calculate break-even units?</h3><p>Divide your monthly fixed costs by your contribution margin per unit, which is your selling price minus your variable cost per unit. Round up to the next whole unit.</p><h3>What counts as a fixed cost?</h3><p>Costs that stay the same no matter how much you sell: rent, salaries, software, insurance and loan repayments. Materials, packaging and payment fees are variable costs.</p><h3>How can I lower my break-even point?</h3><p>Raise your price, cut the cost of each unit, or reduce fixed costs. A small price increase usually moves break-even the most, which the price row in this calculator shows.</p></section>
 <section class="tools"><h2>More free business calculators</h2><div class="tl"><a href="https://kabiyevamalika.github.io/cash-runway-calculator/"><b>Cash Runway Calculator</b><span>How many months until your business runs out of cash.</span></a><a href="https://kabiyevamalika.github.io/freelance-rate-calculator/"><b>Freelance Rate Calculator</b><span>The hourly and day rate you need to hit your income goal.</span></a></div></section>
+<section class="faq embedbox"><h2>Add this calculator to your website</h2><p>Free to use on any blog or website. Copy this code and paste it into your page:</p><textarea readonly rows="4" onclick="this.select()">&lt;iframe src=&quot;https://kabiyevamalika.github.io/break-even-calculator/?embed=1&quot; width=&quot;100%&quot; height=&quot;950&quot; style=&quot;border:0&quot; loading=&quot;lazy&quot; title=&quot;Break-Even Calculator&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;&lt;a href=&quot;https://kabiyevamalika.github.io/break-even-calculator/&quot;&gt;Free break-even calculator&lt;/a&gt; by kabiyevamalika.github.io&lt;/p&gt;</textarea></section>
 <footer>This calculator is for planning only and is not financial advice. All numbers stay in your browser.</footer>
 </main>
+<script>(function(){if(/[?&]embed=1/.test(location.search)){document.body.classList.add("embed");var a=document.querySelectorAll("a");for(var i=0;i<a.length;i++){a[i].target="_blank";a[i].rel="noopener"}}})();</script>
 <script>
 const $ = id => document.getElementById(id);
 function num(id){ const v = parseFloat($(id).value); return isFinite(v) ? Math.min(Math.max(v,0),1e12) : 0; }
