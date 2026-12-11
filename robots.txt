@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kabiyevamalika.github.io/sitemap.xml
